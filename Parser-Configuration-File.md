@@ -15,3 +15,4 @@ As of the time, this page is written, there are four elements and five dictionar
 ### Decorators (Dictionary) 
 ### Reply (Dictionary)
 ### Error Codes (Dictionary) 
+### Help String (Dictionary
