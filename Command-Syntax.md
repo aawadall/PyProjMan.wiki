@@ -1,4 +1,4 @@
 # Interactive Command Line Interface 
 
 ## Creating a Project
-`CREATE PROJECT [<project name>]`
+`CREATE PROJ|PROJECT [<project name>]`
