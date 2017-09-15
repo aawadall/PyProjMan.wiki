@@ -1,2 +1,4 @@
 # Interactive Command Line Interface 
-TODO
+
+## Creating a Project
+`CREATE PROJECT [<project name>]`
