@@ -1,8 +1,21 @@
-If you want to contribute in this project, you need to understand its components, and how it works
+If you want to contribute in this project, you will need to understand its components, and how it works
 
 ## Directory Structure
+
 ### Root
 Contains starting program, configuration files and basic project documentation
+#### Configuration Files
+The following configuration files are located at the root directory:
+* .bettercodehub.yml
+* .gitignore
+* .gitlab-ci.yml
+* .travis.yml
+* _config.yml
+* requirements.txt
+
+#### Documentation
+#### Entry File
+The entry to this program is done through the file `py_proj_man.py`
 
 ### docs
 Contains more in depth documentation as a form of markdown files
