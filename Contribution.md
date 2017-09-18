@@ -14,6 +14,11 @@ The following configuration files are located at the root directory:
 * requirements.txt
 
 #### Documentation
+Basic documentation required by github 
+* CODE_OF_CONDUCT.md
+* CONTRIBUTING.md
+* LICNESE
+* README.md
 #### Entry File
 The entry to this program is done through the file `py_proj_man.py`
 
