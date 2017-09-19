@@ -33,3 +33,4 @@ python3 py_proj_man.py
 ```
 
 This will open an interactive command line interface, you can start by typing `HELP` or `MANUAL` or `MAN` to learn about commands supported 
+_note that the ICLI is case insensitive_ 
